@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="470" rx="16" ry="16" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(96%,96%,94%); fill-rule: evenodd;"/>
+			<rect x="20" y="438" width="28" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(84%,27%,31%); fill-rule: evenodd;"/>
+			<text x="58" y="436" style="font-family: Arial-Bold; font-size: 9px;fill: rgb(84%,27%,31%); stroke:none;" transform="translate(0,872) scale(1,-1)">CATÁLOGO</text>
+			<text x="24" y="411" style="font-family: Arial-Bold; font-size: 22px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,822) scale(1,-1)">De una consulta a una ficha</text>
+			<rect x="24" y="330" width="432" height="58" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="24" y="332" width="432" height="58" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="370" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(84%,27%,31%); fill-rule: evenodd;"/>
+			<text x="48" y="371" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,742) scale(1,-1)">Servicio autorizado</text>
+			<text x="36" y="347" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,694) scale(1,-1)">Recibe la solicitud con el identificador del título.</text>
+			<rect x="24" y="236" width="196" height="61" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="24" y="238" width="196" height="61" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="279" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<text x="48" y="280" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">Índice por ID</text>
+			<text x="36" y="253" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,506) scale(1,-1)">Relaciona el ID con un ordinal.</text>
+			<rect x="260" y="236" width="196" height="61" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="260" y="238" width="196" height="61" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="272" y="279" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<text x="284" y="280" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">Registro del título</text>
+			<text x="272" y="253" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,506) scale(1,-1)">Datos y referencias de Hollow.</text>
+			<path d="M 122,332 L 122,299 Z" style="stroke: rgb(70%,48%,19%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 4, 3;"/>
+			<polygon points="122 299, 124.8766 304.2655, 119.1234 304.2655" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,48%,19%); fill-rule: evenodd;"/>
+			<text x="142.416259765625" y="310" style="font-family: Arial; font-size: 8.5px;fill: rgb(70%,48%,19%); stroke:none;" transform="translate(0,620) scale(1,-1)">consulta por ID</text>
+			<path d="M 220,269 L 260,269 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="260 269, 254.7345 271.8766, 254.7345 266.1234" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<text x="227.9921875" y="279" style="font-family: Arial; font-size: 8px;fill: rgb(25%,47%,72%); stroke:none;" transform="translate(0,558) scale(1,-1)">ordinal</text>
+			<path d="M 358,238 L 358,215 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 358,215 L 90,215 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 90,215 L 90,194 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="90 194, 92.87655 199.2655, 87.12345 199.2655" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<path d="M 358,215 L 240,215 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 240,215 L 240,194 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="240 194, 242.8766 199.2655, 237.1234 199.2655" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<path d="M 358,215 L 390,215 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 390,215 L 390,194 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="390 194, 392.8766 199.2655, 387.1234 199.2655" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<text x="183.7767333984375" y="224" style="font-family: Arial; font-size: 8.5px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,448) scale(1,-1)">Referencias a las colecciones</text>
+			<rect x="24" y="106" width="132" height="86" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="24" y="108" width="132" height="86" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="174" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(25%,47%,72%); fill-rule: evenodd;"/>
+			<text x="48" y="175" style="font-family: Arial-Bold; font-size: 9px;fill: rgb(25%,47%,72%); stroke:none;" transform="translate(0,350) scale(1,-1)">LIST</text>
+			<text x="36" y="155" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,310) scale(1,-1)">Lista</text>
+			<text x="36" y="140" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,280) scale(1,-1)">Conserva la secuencia.</text>
+			<text x="36" y="119" style="font-family: Arial; font-size: 8.5px;fill: rgb(25%,47%,72%); stroke:none;" transform="translate(0,238) scale(1,-1)">Ep. 1 → Ep. 2 → Ep. 3</text>
+			<rect x="174" y="106" width="132" height="86" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="174" y="108" width="132" height="86" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="186" y="174" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(15%,52%,49%); fill-rule: evenodd;"/>
+			<text x="198" y="175" style="font-family: Arial-Bold; font-size: 9px;fill: rgb(15%,52%,49%); stroke:none;" transform="translate(0,350) scale(1,-1)">SET</text>
+			<text x="186" y="155" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,310) scale(1,-1)">Conjunto</text>
+			<text x="186" y="140" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,280) scale(1,-1)">Evita duplicados.</text>
+			<text x="186" y="119" style="font-family: Arial; font-size: 8.5px;fill: rgb(15%,52%,49%); stroke:none;" transform="translate(0,238) scale(1,-1)">Drama  ·  Suspenso</text>
+			<rect x="324" y="106" width="132" height="86" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(89%,90%,90%); fill-rule: evenodd;"/>
+			<rect x="324" y="108" width="132" height="86" rx="11" ry="11" style="stroke: rgb(88%,89%,90%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="336" y="174" width="4" height="9" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(84%,27%,31%); fill-rule: evenodd;"/>
+			<text x="348" y="175" style="font-family: Arial-Bold; font-size: 9px;fill: rgb(84%,27%,31%); stroke:none;" transform="translate(0,350) scale(1,-1)">MAP</text>
+			<text x="336" y="155" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,310) scale(1,-1)">Mapa</text>
+			<text x="336" y="140" style="font-family: Arial; font-size: 9px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,280) scale(1,-1)">Asocia clave y valor.</text>
+			<text x="336" y="119" style="font-family: Arial; font-size: 8.5px;fill: rgb(84%,27%,31%); stroke:none;" transform="translate(0,238) scale(1,-1)">es: descripción</text>
+			<path d="M 90,108 L 90,93 Z" style="stroke: rgb(15%,52%,49%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 90,93 L 240,93 Z" style="stroke: rgb(15%,52%,49%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 390,108 L 390,93 Z" style="stroke: rgb(15%,52%,49%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 390,93 L 240,93 Z" style="stroke: rgb(15%,52%,49%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 240,108 L 240,80 Z" style="stroke: rgb(15%,52%,49%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="240 80, 242.8766 85.2655, 237.1234 85.2655" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,52%,49%); fill-rule: evenodd;"/>
+			<rect x="24" y="26" width="432" height="54" rx="11" ry="11" style="stroke: none; stroke-linecap: butt; stroke-width: 0.8; fill: rgb(88%,93%,92%); fill-rule: evenodd;"/>
+			<text x="40" y="58" style="font-family: Arial-Bold; font-size: 13px;fill: rgb(15%,52%,49%); stroke:none;" transform="translate(0,116) scale(1,-1)">Ficha lista para responder</text>
+			<text x="40" y="41" style="font-family: Arial; font-size: 10px;fill: rgb(9%,15%,23%); stroke:none;" transform="translate(0,82) scale(1,-1)">El servicio reúne los datos y devuelve la respuesta.</text>
+			<path d="M 24,12 L 43,12 Z" style="stroke: rgb(25%,47%,72%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="49" y="9" style="font-family: Arial; font-size: 8px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,18) scale(1,-1)">Datos y referencias</text>
+			<path d="M 210,12 L 229,12 Z" style="stroke: rgb(70%,48%,19%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 4, 3;"/>
+			<text x="235" y="9" style="font-family: Arial; font-size: 8px;fill: rgb(39%,44%,51%); stroke:none;" transform="translate(0,18) scale(1,-1)">Señal de consulta</text>
+		</g>
+	</g>
+</svg>
